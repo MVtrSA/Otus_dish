@@ -1,0 +1,31 @@
+PLMS/
+├── README.md
+│
+├── 01-project-management/
+│   ├── 01-overview.md
+│   ├── 02-goals.md
+│   ├── 03-solution-and-mvp.md
+│   ├── 04-methodology.md
+│   ├── 05-team.md
+│   ├── 06-backlog.md
+│   ├── 07-resource-estimation.md
+│   ├── 08-roadmap-and-gantt.md
+│   └── 09-project-risks.md
+│
+├── 02-architecture/
+│   ├── 01-as-is/
+│   │   ├── description.md
+│   │   └── diagrams/
+│   ├── 02-to-be/
+│   │   ├── description.md
+│   │   ├── context.drawio
+│   │   ├── containers.drawio
+│   │   └── components/
+│   ├── 03-atam.md
+│   ├── 04-nfr.md
+│   ├── 05-security.md
+│   └── 06-architecture-report.md
+│
+└── 03-recommendations/
+    ├── 01-refactoring.md
+    └── 02-documentation-process.md
