@@ -4,7 +4,5 @@
 │   │   └── diagrams/
 │   ├── 02-to-be/
 │   │   ├── description.md
-│   │   ├── context.drawio
-│   │   ├── containers.drawio
-│   │   └── components/
-│
+│   │   └── diagrams/
+│Осталось
