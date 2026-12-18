@@ -1,8 +1,0 @@
-├── 02-architecture/
-│   ├── 01-as-is/
-│   │   ├── description.md
-│   │   └── diagrams/
-│   ├── 02-to-be/
-│   │   ├── description.md
-│   │   └── diagrams/
-│Осталось
